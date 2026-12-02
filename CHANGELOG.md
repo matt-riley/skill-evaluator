@@ -4,6 +4,13 @@ description: Changelog for skill-evaluator, listing releases and notable changes
 ---
 
 
+## [1.6.3](https://github.com/matt-riley/skill-evaluator/compare/v1.6.2...v1.6.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump ws to 8.23.1 (CVE-2026-140009) ([#202](https://github.com/matt-riley/skill-evaluator/issues/202)) ([2411409](https://github.com/matt-riley/skill-evaluator/commit/24114097c934143f221f79187c862339bd3b18ad))
+
 ## [1.6.2](https://github.com/matt-riley/skill-evaluator/compare/v1.6.1...v1.6.2) (2026-11-04)
 
 

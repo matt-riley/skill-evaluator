@@ -20,7 +20,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: matt-riley/matt-riley-ci/.github/workflows/release-please.yml@88ec9ce03e45b3d5c484800681777452a335e113 # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/release-please.yml@8526bf82dbe51e5c0f5db5a2fe7ad09b03a60107 # v4
     secrets:
       token: ${{ secrets.RELEASE_PLEASE_TOKEN || secrets.GITHUB_TOKEN }}
 

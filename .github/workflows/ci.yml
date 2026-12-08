@@ -16,7 +16,7 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}:${{ github.ref }}:ci
       cancel-in-progress: true
-    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@e8a2503259d33b925cad2bc018e052a2579f441d # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@88ec9ce03e45b3d5c484800681777452a335e113 # v4
     with:
       test: true
       lint: true
@@ -31,4 +31,4 @@ jobs:
       cancel-in-progress: true
     needs: ci
     if: ${{ always() }}
-    uses: matt-riley/matt-riley-ci/.github/workflows/go-security.yml@e8a2503259d33b925cad2bc018e052a2579f441d # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/go-security.yml@88ec9ce03e45b3d5c484800681777452a335e113 # v4

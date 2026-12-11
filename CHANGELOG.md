@@ -4,6 +4,13 @@ description: Changelog for skill-evaluator, listing releases and notable changes
 ---
 
 
+## [1.6.4](https://github.com/matt-riley/skill-evaluator/compare/v1.6.3...v1.6.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.27.5 for stdlib vulnerabilities ([#207](https://github.com/matt-riley/skill-evaluator/issues/207)) ([9fdd223](https://github.com/matt-riley/skill-evaluator/commit/9fdd22371da2154daacb3cf8a4d57492849fec01))
+
 ## [1.6.3](https://github.com/matt-riley/skill-evaluator/compare/v1.6.2...v1.6.3) (2026-12-02)
 
 

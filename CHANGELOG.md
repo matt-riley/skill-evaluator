@@ -4,6 +4,14 @@ description: Changelog for skill-evaluator, listing releases and notable changes
 ---
 
 
+## [1.6.4](https://github.com/matt-riley/skill-evaluator/compare/v1.6.3...v1.6.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.27.5 for stdlib vulnerabilities ([#207](https://github.com/matt-riley/skill-evaluator/issues/207)) ([9fdd223](https://github.com/matt-riley/skill-evaluator/commit/9fdd22371da2154daacb3cf8a4d57492849fec01))
+* **pi:** enforce read-only Go checks before commit and push ([#209](https://github.com/matt-riley/skill-evaluator/issues/209)) ([9a99dd1](https://github.com/matt-riley/skill-evaluator/commit/9a99dd1ccf4690253974cf773e8441cec77a6cc6))
+
 ## [1.6.3](https://github.com/matt-riley/skill-evaluator/compare/v1.6.2...v1.6.3) (2026-12-02)
 
 

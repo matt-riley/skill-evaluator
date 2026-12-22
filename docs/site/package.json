@@ -15,7 +15,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.0.0",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.3",
     "@jdevalk/astro-seo-graph": "^2.0.0",
     "@tailwindcss/vite": "^4.2.1",

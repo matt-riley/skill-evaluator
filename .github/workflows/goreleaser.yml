@@ -9,7 +9,7 @@ jobs:
   goreleaser:
     permissions:
       contents: write
-    uses: matt-riley/matt-riley-ci/.github/workflows/go-goreleaser.yml@4619c6135c37e9dd04e0e000466f4ae037c6d6e8 # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/go-goreleaser.yml@480e0209d39349b304772856be911b9479237c9f # v4
     with:
       environment: release
     secrets:

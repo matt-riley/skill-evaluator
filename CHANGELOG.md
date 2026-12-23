@@ -4,6 +4,13 @@ description: Changelog for skill-evaluator, listing releases and notable changes
 ---
 
 
+## [1.6.5](https://github.com/matt-riley/skill-evaluator/compare/v1.6.4...v1.6.5) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** override domutils and css-what for security advisories ([#216](https://github.com/matt-riley/skill-evaluator/issues/216)) ([6f246c0](https://github.com/matt-riley/skill-evaluator/commit/6f246c0cd3a2348792cb544b5db89bf0f027c64b))
+
 ## [1.6.4](https://github.com/matt-riley/skill-evaluator/compare/v1.6.3...v1.6.4) (2026-12-15)
 
 

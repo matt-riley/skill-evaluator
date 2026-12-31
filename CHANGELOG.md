@@ -4,6 +4,13 @@ description: Changelog for skill-evaluator, listing releases and notable changes
 ---
 
 
+## [1.6.6](https://github.com/matt-riley/skill-evaluator/compare/v1.6.5...v1.6.6) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update astro to 7.5.5 ([#220](https://github.com/matt-riley/skill-evaluator/issues/220)) ([bc9b038](https://github.com/matt-riley/skill-evaluator/commit/bc9b038d822da2de032c60d033d8f2610f3c113d))
+
 ## [1.6.5](https://github.com/matt-riley/skill-evaluator/compare/v1.6.4...v1.6.5) (2026-12-23)
 
 
